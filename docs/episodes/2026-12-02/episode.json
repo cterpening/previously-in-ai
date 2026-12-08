@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-02",
+  "title": "Google ships Gemini 4 Live and Live Translate",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in AI. December second, twenty twenty-six. Two new models on the Gemini Live API tackle different jobs: conversation and translation."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "Gemini 4 Live",
+      "Gemini 4 Live is out on Google's developer Live API. It's for interactive voice, with a fast default and higher thinking levels for requests that need deeper reasoning. If you already have a voice workflow, compare when the first audio arrives and how it handles an interruption. That tells you more about whether to switch than the model name alone.",
+      "Gemini API changelog: Gemini 4 Live and Live Translate",
+      "https://aistudio.google.com/docs/changelog#12-02-2026",
+      "Developer API release"
+    ],
+    [
+      "Gemini 4 Live Translate",
+      "Live Translate is a separate model for speech-to-speech translation. Start with the actual language pairs you need, then check how it handles names, jargon, and people speaking over one another. Both models were announced for the Live API. That doesn't establish availability in the consumer app or in every Google Cloud deployment.",
+      "Google Gemini Live translation guide",
+      "https://aistudio.google.com/docs/live-api/live-translate",
+      "Developer API release"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in AI."
+    ]
+  ],
+  "duration": 68.649796,
+  "audio": "previously-in-ai-2026-12-02.mp3",
+  "sha256": "b16d4f0ccad2866fa5895c37834f3709ef69e046db8ee68eccc8e51a2cd41a21",
+  "script_sha": "1ed4aec120b748b516be0053dd40076d8853d472e67b20c557408dab4862bced"
+}

@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-01",
+  "title": "Amazon Ergo ships as OpenAI retires older image models",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in AI. December first, twenty twenty-six. Amazon releases Ergo, OpenAI retires older image model IDs, and Google announces a different kind of model switch."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "New model: Amazon Ergo",
+      "Amazon released Ergo with downloadable weights and a hosted way to try it. That gives teams a choice: evaluate the hosted version first, or test the weights where they can control their own deployment. A release from Amazon is not, by itself, a statement about which Bedrock regions or endpoints carry it. Check the model card and terms before choosing where to run it.",
+      "Amazon’s Ergo release",
+      "https://www.aboutamazon.com/amazon-ergo",
+      "Open-weight release"
+    ],
+    [
+      "OpenAI image model shutdown",
+      "OpenAI’s public API schedule lists December first as the shutdown date for GPT Image one Mini, GPT Image one point five and its dated snapshot, and the ChatGPT Image Latest API ID. The listed replacements are GPT Image two point six Sunburst or Flare. Search your integration for those old IDs and test the new one before you deploy the change. This is about the direct API, not what appears in the ChatGPT app.",
+      "OpenAI API deprecations: December 1 shutdowns",
+      "https://developers.openai.com/api/docs/deprecations#past-deprecations",
+      "Direct API shutdown"
+    ],
+    [
+      "Retirement announced: Gemini 4 Argon",
+      "Google announced that Gemini 4 Argon will leave the AI Studio model picker on December fifteenth. The Gemini Developer API won't simply stop answering under the old ID. Google says requests will route to Carbon instead. If you call Argon, use the time before the change to try Carbon on the prompts your application relies on.",
+      "Gemini API changelog: December 1",
+      "https://aistudio.google.com/docs/changelog#12-01-2026",
+      "Future routing change announced"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in AI."
+    ]
+  ],
+  "duration": 106.475102,
+  "audio": "previously-in-ai-2026-12-01.mp3",
+  "sha256": "1246d8f2ea8b9083d4e302d9cfb17e1e987bf54390ab55c966331111bdfe40fe",
+  "script_sha": "c64750be07afae525642fd0d9c0f3c35972e83ca90833f7637acdbdbe608a46d"
+}

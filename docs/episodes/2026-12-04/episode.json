@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "title": "Qwen4 ships weights, and MiniMax M4 launches as a hosted model",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in AI. December fourth, twenty twenty-six. Two new model releases, but only one of these comes with downloadable weights today."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "Qwen4-35B-A3B",
+      "The Qwen team lists December fourth as the release date for Qwen4 thirty-five B, A three B. The weights are available on Hugging Face and ModelScope. Thirty-five B is the total parameter count; the active parameter count is much smaller. That's not a promise that it will fit in the memory you'd use for a three-billion-parameter model. Check the chosen weights, quantization, and context length on your own hardware before committing.",
+      "Qwen team’s release notes and weight links",
+      "https://github.com/QwenLM/Qwen4",
+      "Open-weight release"
+    ],
+    [
+      "MiniMax M4 hosted launch",
+      "MiniMax announced M4 on its own API, M Plan, and MiniMax Code. It describes downloadable weights as forthcoming. If you need a model you can deploy yourself, don't treat that promise as a release. If hosted access is fine, check which of those routes works for your evaluation.",
+      "MiniMax M4 launch and access",
+      "https://www.minimax.io/blog/m4",
+      "Hosted model release"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in AI."
+    ]
+  ],
+  "duration": 70.974694,
+  "audio": "previously-in-ai-2026-12-04.mp3",
+  "sha256": "63880938be2a1dc7440546dfc291acc98285010d050d56b6b9f733f79cc6de32",
+  "script_sha": "f2bc4c571f08f0a483cf3479c8a673dc686e02e0261db48df18da5eda15dc56f"
+}

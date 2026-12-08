@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "title": "Retirement Watch: Gemini 4 Argon and Claude Opus 4.5",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in AI. December eighth, twenty twenty-six. One week until the Gemini 4 Argon switch. And one Claude model has three retirement dates, depending on where you run it."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "Seven-day watch: Gemini 4 Argon",
+      "If your app still calls Gemini 4 Argon, you have one week to test the change. On December fifteenth, Argon disappears from the Google AI Studio picker. But on the Gemini Developer API, calls to the old model ID will go to Gemini 4 Carbon instead of failing. The per-token rates match; that does not make the bill or response time identical. Run a few of your hardest prompts against Carbon, check token use and timeouts, then switch the model ID explicitly so you know what you're running.",
+      "Google Gemini model deprecations: Gemini 4 Argon",
+      "https://aistudio.google.com/docs/deprecations#gemini-4-models",
+      "Automatic routing on December 15"
+    ],
+    [
+      "One Claude model, three deadlines",
+      "Claude Opus four point five is a good reminder that a model name is not a retirement date. The direct Claude API and Google's managed partner model list January twenty-second, twenty twenty-seven. Microsoft's Foundry Marketplace lists February twenty-second for version one. Amazon Bedrock lists May twenty-third in the commercial regions specified in its notice. February twenty-third is when extended access starts on Bedrock, not the final cutoff. If you use Opus four point five, look up the exact model ID and deployment you call. Then test the replacement on that platform. Don't assume a commercial date applies to your government deployment.",
+      "Anthropic Claude API retirement and replacement",
+      "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "Retirement planning"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in AI."
+    ]
+  ],
+  "duration": 105.116735,
+  "audio": "previously-in-ai-2026-12-08.mp3",
+  "sha256": "d8cc71c7e2c8d54fda16d425598e4cb8787fb22d96d2d031a90ba85248c689b5",
+  "script_sha": "079d97280f207380acc4c191a340be4c3e964eef4631653424c3c29fce67d7b7"
+}

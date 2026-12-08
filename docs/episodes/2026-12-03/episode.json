@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-03",
+  "title": "Molmo 3 open weights and FLUX 3.1 Image",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in AI. December third, twenty twenty-six. Two visual models shipped, with two different ways to get them."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "Molmo 3 open weights",
+      "Ai2 released Molmo 3 in four-billion and eight-billion parameter variants, with weights, code, and data available. The models target visual grounding and spatial reasoning. If you're considering one, pick a small set of images where you know exactly what the right answer is. Test whether the model points to the correct object, not just whether its written answer sounds right. Use the model card to check the exact variant you plan to run.",
+      "Ai2’s Molmo 3 release",
+      "https://allenai.org/blog/molmo3",
+      "Open-weight release"
+    ],
+    [
+      "FLUX 3.1 Image",
+      "Black Forest Labs released FLUX three point one Image in its Image Studio and through its own developer API. That's a hosted release. If you're comparing it against your current image generator, give both the same editing task with a reference image and check what each preserves. The hosted launch doesn't mean this exact model's weights are available to download.",
+      "Black Forest Labs: FLUX 3.1 Image availability",
+      "https://bfl.ai/blog/flux-3-1/",
+      "Hosted model release"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in AI."
+    ]
+  ],
+  "duration": 75.781224,
+  "audio": "previously-in-ai-2026-12-03.mp3",
+  "sha256": "2930cc7337ffd8ec28540ffd8e58e092de0ee379cdb98396a9cac76ed710b0e5",
+  "script_sha": "b2898f62cd1e7bda7f1713bce7708d883dd202927651fc2b84625ec7fcf37646"
+}

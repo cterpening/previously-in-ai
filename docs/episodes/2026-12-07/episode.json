@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-07",
+  "title": "Cohere releases Transcribe 2 and Transcribe 2 Nano",
+  "chapters": [
+    [
+      "Opening",
+      "Previously in AI. December seventh, twenty twenty-six. Cohere put out two open-weight speech-to-text models, including a smaller version for lighter deployments."
+    ],
+    [
+      "About the show",
+      "This is an independent briefing with AI-generated narration."
+    ],
+    [
+      "Transcribe 2 and Transcribe 2 Nano",
+      "Cohere released Transcribe 2 and Transcribe 2 Nano. Both are speech-to-text models with word timestamps and fourteen supported languages. Nano is the smaller option to test if you're running on a constrained device or processing a lot of audio. Don't pick from model size alone. Try a noisy recording with the accents and terms your users actually speak, then compare transcription and timing on the hardware you plan to use.",
+      "Cohere’s Transcribe 2 release notes",
+      "https://docs.cohere.com/changelog/transcribe-2",
+      "Open-weight release"
+    ],
+    [
+      "Close",
+      "Source links and the transcript are on the episode page. That's Previously in AI."
+    ]
+  ],
+  "duration": 51.591837,
+  "audio": "previously-in-ai-2026-12-07.mp3",
+  "sha256": "6931bc4086d7536009797680c4b3b61f4a8a6198a29bc3b002d837ee11029e79",
+  "script_sha": "c8d524051643c04e042939e2167bd04a2628d2bae948bf6ba9d4342475f98239"
+}

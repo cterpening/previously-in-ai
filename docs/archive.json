@@ -1,0 +1,53 @@
+{
+  "show": "Previously in AI",
+  "start": "2026-12-01",
+  "through": "2026-12-08",
+  "episodes": [
+    {
+      "date": "2026-12-01",
+      "title": "Amazon Ergo ships as OpenAI retires older image models",
+      "duration": 106.475102,
+      "audio": "previously-in-ai-2026-12-01.mp3",
+      "sha256": "1246d8f2ea8b9083d4e302d9cfb17e1e987bf54390ab55c966331111bdfe40fe"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Google ships Gemini 4 Live and Live Translate",
+      "duration": 68.649796,
+      "audio": "previously-in-ai-2026-12-02.mp3",
+      "sha256": "b16d4f0ccad2866fa5895c37834f3709ef69e046db8ee68eccc8e51a2cd41a21"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Molmo 3 open weights and FLUX 3.1 Image",
+      "duration": 75.781224,
+      "audio": "previously-in-ai-2026-12-03.mp3",
+      "sha256": "2930cc7337ffd8ec28540ffd8e58e092de0ee379cdb98396a9cac76ed710b0e5"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Qwen4 ships weights, and MiniMax M4 launches as a hosted model",
+      "duration": 70.974694,
+      "audio": "previously-in-ai-2026-12-04.mp3",
+      "sha256": "63880938be2a1dc7440546dfc291acc98285010d050d56b6b9f733f79cc6de32"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Cohere releases Transcribe 2 and Transcribe 2 Nano",
+      "duration": 51.591837,
+      "audio": "previously-in-ai-2026-12-07.mp3",
+      "sha256": "6931bc4086d7536009797680c4b3b61f4a8a6198a29bc3b002d837ee11029e79"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Retirement Watch: Gemini 4 Argon and Claude Opus 4.5",
+      "duration": 105.116735,
+      "audio": "previously-in-ai-2026-12-08.mp3",
+      "sha256": "d8cc71c7e2c8d54fda16d425598e4cb8787fb22d96d2d031a90ba85248c689b5"
+    }
+  ],
+  "no_episode": [
+    "2026-12-05",
+    "2026-12-06"
+  ]
+}
