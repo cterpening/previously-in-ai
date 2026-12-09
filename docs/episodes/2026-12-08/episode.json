@@ -1,36 +1,60 @@
 {
   "date": "2026-12-08",
-  "title": "Retirement Watch: Gemini 4 Argon and Claude Opus 4.5",
+  "title": "Nano Banana 3 launches, plus Gemini and Claude retirement dates",
   "chapters": [
     [
       "Opening",
-      "Previously in AI. December eighth, twenty twenty-six. One week until the Gemini 4 Argon switch. And one Claude model has three retirement dates, depending on where you run it."
+      "Previously in AI. December eighth, twenty twenty-six. Google launches Nano Banana 3. There’s a week left before the Gemini 4 Argon switch, and Claude Opus four point five has different deadlines depending on where you run it."
     ],
     [
       "About the show",
-      "This is an independent briefing with AI-generated narration."
+      "This is an independent briefing with AI-generated narration. The creator built it to run overnight, so it’s ready when the workday starts."
+    ],
+    [
+      "New model: Nano Banana 3",
+      "Google introduced Nano Banana 3 for creating and editing images. Google says it can separate objects into editable layers and make targeted changes without rebuilding the rest of the image. It’s rolling out in the Gemini app, with access for builders on the paid Gemini API tier and in Google AI Studio with qualifying access. If you already have an image workflow, try one task you actually do: replace a label or remove a background, then check how well the model preserves the rest. Features vary by product."
     ],
     [
       "Seven-day watch: Gemini 4 Argon",
-      "If your app still calls Gemini 4 Argon, you have one week to test the change. On December fifteenth, Argon disappears from the Google AI Studio picker. But on the Gemini Developer API, calls to the old model ID will go to Gemini 4 Carbon instead of failing. The per-token rates match; that does not make the bill or response time identical. Run a few of your hardest prompts against Carbon, check token use and timeouts, then switch the model ID explicitly so you know what you're running.",
-      "Google Gemini model deprecations: Gemini 4 Argon",
-      "https://aistudio.google.com/docs/deprecations#gemini-4-models",
-      "Automatic routing on December 15"
+      "If your app still calls Gemini 4 Argon, you have one week to test the change. On December fifteenth, Argon disappears from the Google AI Studio picker. But on the Gemini Developer API, calls to the old model ID will go to Gemini 4 Carbon instead of failing. The per-token rates match; that does not make the bill or response time identical. Run a few of your hardest prompts against Carbon, check token use and timeouts, then switch the model ID explicitly so you know what you're running."
     ],
     [
       "One Claude model, three deadlines",
-      "Claude Opus four point five is a good reminder that a model name is not a retirement date. The direct Claude API and Google's managed partner model list January twenty-second, twenty twenty-seven. Microsoft's Foundry Marketplace lists February twenty-second for version one. Amazon Bedrock lists May twenty-third in the commercial regions specified in its notice. February twenty-third is when extended access starts on Bedrock, not the final cutoff. If you use Opus four point five, look up the exact model ID and deployment you call. Then test the replacement on that platform. Don't assume a commercial date applies to your government deployment.",
-      "Anthropic Claude API retirement and replacement",
-      "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-      "Retirement planning"
+      "Claude Opus four point five is a good reminder that a model name is not a retirement date. The direct Claude API and Google's managed partner model list January twenty-second, twenty twenty-seven. Microsoft's Foundry Marketplace lists February twenty-second for version one. Amazon Bedrock lists May twenty-third in the commercial regions specified in its notice. February twenty-third is when extended access starts on Bedrock, not the final cutoff. If you use Opus four point five, look up the exact model ID and deployment you call. Then test the replacement on that platform. Don't assume a commercial date applies to your government deployment."
     ],
     [
       "Close",
       "Source links and the transcript are on the episode page. That's Previously in AI."
     ]
   ],
-  "duration": 105.116735,
+  "duration": 153.312653,
   "audio": "previously-in-ai-2026-12-08.mp3",
-  "sha256": "d8cc71c7e2c8d54fda16d425598e4cb8787fb22d96d2d031a90ba85248c689b5",
-  "script_sha": "079d97280f207380acc4c191a340be4c3e964eef4631653424c3c29fce67d7b7"
+  "sha256": "6817d723b2ea3ab3be85cf40fe3b8a54c0e789a09e8505b64c51d62b529e9542",
+  "script_sha": "665f3a0e20c1c60d5973e4befcd8056bc5fee096f547b16c0297bdd1dc64a9bf",
+  "sources": [
+    [
+      "Google: Nano Banana 3 launch and product availability",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    ],
+    [
+      "Google Gemini model deprecations: Gemini 4 Argon",
+      "https://aistudio.google.com/docs/deprecations#gemini-4-models"
+    ],
+    [
+      "Anthropic Claude API retirement and replacement",
+      "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    ],
+    [
+      "Google Cloud: partner model deprecations",
+      "https://docs.cloud.google.com/gemini/platform/models/deprecations/partner-models"
+    ],
+    [
+      "Microsoft Foundry: model retirement schedule",
+      "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule?view=foundry"
+    ],
+    [
+      "Amazon Bedrock: legacy model lifecycle",
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+    ]
+  ]
 }
