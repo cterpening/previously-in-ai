@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Previously in AI</title>
+    <link>https://cterpening.github.io/previously-in-ai/</link>
+    <atom:link href="https://cterpening.github.io/previously-in-ai/feed.xml" rel="self" type="application/rss+xml" />
+    <description>An independent short briefing. New AI models, access changes, and retirements, with a focus on what is available and what to verify. Narration is AI-generated.</description>
+    <language>en-us</language>
+    <itunes:author>Previously in AI</itunes:author>
+    <itunes:owner>
+      <itunes:name>Previously in AI</itunes:name>
+      <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cterpening.github.io/previously-in-ai/artwork/show-cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>GPT-6.3 Astra rolls out</title>
+      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-11/</link>
+      <description>December 11, 2026 coverage: GPT-6.3 Astra rolls out. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-11/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-11/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:07:52 +0000</pubDate>
+      <itunes:duration>00:01:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-ai/assets/previously-in-ai-2026-12-11.mp3" length="972167" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Google and Tether release new speech recognition models</title>
+      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-10/</link>
+      <description>December 10, 2026 coverage: Google and Tether release new speech recognition models. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-10/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-10/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:09:01 +0000</pubDate>
+      <itunes:duration>00:01:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-ai/assets/previously-in-ai-2026-12-10.mp3?v=a8f67cf5134d" length="1384473" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Nano Banana 3 launches, plus Gemini and Claude retirement dates</title>
+      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-08/</link>
+      <description>December 8, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-08/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-08/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:17:27 +0000</pubDate>
+      <itunes:duration>00:02:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-ai/assets/previously-in-ai-2026-12-08.mp3?v=6817d723b2ea" length="1840660" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Cohere releases Transcribe 2 and Transcribe 2 Nano</title>
+      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-07/</link>
+      <description>December 7, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-07/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-07/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:17:27 +0000</pubDate>
+      <itunes:duration>00:00:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-ai/assets/previously-in-ai-2026-12-07.mp3" length="619810" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Qwen4 ships weights, and MiniMax M4 launches as a hosted model</title>
+      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-04/</link>
+      <description>December 4, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-04/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-04/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:17:27 +0000</pubDate>
+      <itunes:duration>00:01:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-ai/assets/previously-in-ai-2026-12-04.mp3" length="852453" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Molmo 3 open weights and FLUX 3.1 Image</title>
+      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-03/</link>
+      <description>December 3, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-03/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-03/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:17:27 +0000</pubDate>
+      <itunes:duration>00:01:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-ai/assets/previously-in-ai-2026-12-03.mp3" length="910129" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Google ships Gemini 4 Live and Live Translate</title>
+      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-02/</link>
+      <description>December 2, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-02/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-02/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:17:27 +0000</pubDate>
+      <itunes:duration>00:01:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-ai/assets/previously-in-ai-2026-12-02.mp3" length="824554" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Amazon Ergo ships as OpenAI retires older image models</title>
+      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-01/</link>
+      <description>December 1, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-01/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-01/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:17:27 +0000</pubDate>
+      <itunes:duration>00:01:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-ai/assets/previously-in-ai-2026-12-01.mp3" length="1278552" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
