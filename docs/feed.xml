@@ -17,8 +17,8 @@
     <itunes:type>episodic</itunes:type>
     <item>
       <title>GPT-6.3 Astra rolls out</title>
-      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-11/</link>
-      <description>December 11, 2026 coverage: GPT-6.3 Astra rolls out. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-11/</description>
+      <link>https://ai.previouslyinpodcasts.com/episodes/2026-12-11/</link>
+      <description>&lt;p&gt;December 11, 2026 coverage: GPT-6.3 Astra rolls out. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ai.previouslyinpodcasts.com/episodes/2026-12-11/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://openai.com/index/introducing-gpt-6-3-astra/&quot;&gt;OpenAI: GPT-6.3 Astra announcement and availability&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra&quot;&gt;OpenAI API: GPT-6.3 migration guide&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-11/</guid>
       <pubDate>Sat, 12 Dec 2026 08:07:52 +0000</pubDate>
       <itunes:duration>00:01:21</itunes:duration>
@@ -27,8 +27,8 @@
     </item>
     <item>
       <title>Google and Tether release new speech recognition models</title>
-      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-10/</link>
-      <description>December 10, 2026 coverage: Google and Tether release new speech recognition models. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-10/</description>
+      <link>https://ai.previouslyinpodcasts.com/episodes/2026-12-10/</link>
+      <description>&lt;p&gt;December 10, 2026 coverage: Google and Tether release new speech recognition models. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ai.previouslyinpodcasts.com/episodes/2026-12-10/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/&quot;&gt;Google: Gemini Transcribe 1 and Gemini Transcribe Live 1 launch&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1&quot;&gt;Google Cloud: Gemini Transcribe model documentation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://huggingface.co/blog/qvac/transcribepsy2&quot;&gt;Tether AI Research: TranscribePsy2 model announcement and downloads&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-10/</guid>
       <pubDate>Fri, 11 Dec 2026 08:09:01 +0000</pubDate>
       <itunes:duration>00:01:55</itunes:duration>
@@ -37,8 +37,8 @@
     </item>
     <item>
       <title>Nano Banana 3 launches, plus Gemini and Claude retirement dates</title>
-      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-08/</link>
-      <description>December 8, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-08/</description>
+      <link>https://ai.previouslyinpodcasts.com/episodes/2026-12-08/</link>
+      <description>&lt;p&gt;December 8, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ai.previouslyinpodcasts.com/episodes/2026-12-08/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/&quot;&gt;Google: Nano Banana 3 launch and product availability&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://aistudio.google.com/docs/deprecations#gemini-4-models&quot;&gt;Google Gemini model deprecations: Gemini 4 Argon&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://platform.claude.com/docs/en/about-claude/model-deprecations&quot;&gt;Anthropic Claude API retirement and replacement&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cloud.google.com/gemini/platform/models/deprecations/partner-models&quot;&gt;Google Cloud: partner model deprecations&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule?view=foundry&quot;&gt;Microsoft Foundry: model retirement schedule&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html&quot;&gt;Amazon Bedrock: legacy model lifecycle&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-08/</guid>
       <pubDate>Tue, 08 Dec 2026 14:17:27 +0000</pubDate>
       <itunes:duration>00:02:33</itunes:duration>
@@ -47,8 +47,8 @@
     </item>
     <item>
       <title>Cohere releases Transcribe 2 and Transcribe 2 Nano</title>
-      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-07/</link>
-      <description>December 7, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-07/</description>
+      <link>https://ai.previouslyinpodcasts.com/episodes/2026-12-07/</link>
+      <description>&lt;p&gt;December 7, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ai.previouslyinpodcasts.com/episodes/2026-12-07/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://docs.cohere.com/changelog/transcribe-2&quot;&gt;Cohere’s Transcribe 2 release notes&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-07/</guid>
       <pubDate>Tue, 08 Dec 2026 14:17:27 +0000</pubDate>
       <itunes:duration>00:00:52</itunes:duration>
@@ -57,8 +57,8 @@
     </item>
     <item>
       <title>Qwen4 ships weights, and MiniMax M4 launches as a hosted model</title>
-      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-04/</link>
-      <description>December 4, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-04/</description>
+      <link>https://ai.previouslyinpodcasts.com/episodes/2026-12-04/</link>
+      <description>&lt;p&gt;December 4, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ai.previouslyinpodcasts.com/episodes/2026-12-04/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/QwenLM/Qwen4&quot;&gt;Qwen team’s release notes and weight links&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.minimax.io/blog/m4&quot;&gt;MiniMax M4 launch and access&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-04/</guid>
       <pubDate>Tue, 08 Dec 2026 14:17:27 +0000</pubDate>
       <itunes:duration>00:01:11</itunes:duration>
@@ -67,8 +67,8 @@
     </item>
     <item>
       <title>Molmo 3 open weights and FLUX 3.1 Image</title>
-      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-03/</link>
-      <description>December 3, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-03/</description>
+      <link>https://ai.previouslyinpodcasts.com/episodes/2026-12-03/</link>
+      <description>&lt;p&gt;December 3, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ai.previouslyinpodcasts.com/episodes/2026-12-03/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://allenai.org/blog/molmo3&quot;&gt;Ai2’s Molmo 3 release&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://bfl.ai/blog/flux-3-1/&quot;&gt;Black Forest Labs: FLUX 3.1 Image availability&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-03/</guid>
       <pubDate>Tue, 08 Dec 2026 14:17:27 +0000</pubDate>
       <itunes:duration>00:01:16</itunes:duration>
@@ -77,8 +77,8 @@
     </item>
     <item>
       <title>Google ships Gemini 4 Live and Live Translate</title>
-      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-02/</link>
-      <description>December 2, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-02/</description>
+      <link>https://ai.previouslyinpodcasts.com/episodes/2026-12-02/</link>
+      <description>&lt;p&gt;December 2, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ai.previouslyinpodcasts.com/episodes/2026-12-02/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://aistudio.google.com/docs/changelog#12-02-2026&quot;&gt;Gemini API changelog: Gemini 4 Live and Live Translate&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://aistudio.google.com/docs/live-api/live-translate&quot;&gt;Google Gemini Live translation guide&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-02/</guid>
       <pubDate>Tue, 08 Dec 2026 14:17:27 +0000</pubDate>
       <itunes:duration>00:01:09</itunes:duration>
@@ -87,8 +87,8 @@
     </item>
     <item>
       <title>Amazon Ergo ships as OpenAI retires older image models</title>
-      <link>https://cterpening.github.io/previously-in-ai/episodes/2026-12-01/</link>
-      <description>December 1, 2026 coverage: Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ai/episodes/2026-12-01/</description>
+      <link>https://ai.previouslyinpodcasts.com/episodes/2026-12-01/</link>
+      <description>&lt;p&gt;December 1, 2026 coverage: Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ai.previouslyinpodcasts.com/episodes/2026-12-01/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.aboutamazon.com/amazon-ergo&quot;&gt;Amazon’s Ergo release&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://developers.openai.com/api/docs/deprecations#past-deprecations&quot;&gt;OpenAI API deprecations: December 1 shutdowns&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://aistudio.google.com/docs/changelog#12-01-2026&quot;&gt;Gemini API changelog: December 1&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-01/</guid>
       <pubDate>Tue, 08 Dec 2026 14:17:27 +0000</pubDate>
       <itunes:duration>00:01:46</itunes:duration>
