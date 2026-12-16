@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>OpenAI resolves background Responses API errors</title>
+  <link>https://ai.previouslyinpodcasts.com/episodes/2026-12-15/</link>
+  <description>&lt;p&gt;OpenAI reported elevated errors in background mode for the Responses API and later marked the incident resolved. Check jobs that ran during the incident before resubmitting.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://ai.previouslyinpodcasts.com/episodes/2026-12-15/"&gt;https://ai.previouslyinpodcasts.com/episodes/2026-12-15/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;OpenAI Status: background Responses API incident - &lt;a href="https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3"&gt;https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-ai/episodes/2026-12-15/</guid>
+  <pubDate>Wed, 16 Dec 2026 08:06:44 +0000</pubDate>
+  <itunes:duration>00:01:12</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-ai/assets/previously-in-ai-2026-12-15.mp3" length="861147" type="audio/mpeg" />
+</item>
+    <item>
       <title>Gemini Live 2.5 native audio reaches its retirement date</title>
       <link>https://ai.previouslyinpodcasts.com/episodes/2026-12-13/</link>
       <description>&lt;p&gt;Google reached the retirement date for Gemini Live 2.5 native audio. Check integrations still pinned to the retired model and review Google’s model lifecycle guidance.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://ai.previouslyinpodcasts.com/episodes/2026-12-13/"&gt;https://ai.previouslyinpodcasts.com/episodes/2026-12-13/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Google Gemini platform model lifecycle - &lt;a href="https://docs.cloud.google.com/gemini/platform/models/model-versions"&gt;https://docs.cloud.google.com/gemini/platform/models/model-versions&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
